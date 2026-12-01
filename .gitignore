@@ -50,3 +50,18 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Build output and generated data
+cpu/bin/
+__pycache__/
+*.pyc
+cachegrind.out.*
+callgrind.out.*
+perf.data*
+cpu/**/*.s
+cpu/**/*.bin
+cpu/**/*.dat
+*.code-workspace
+# image outputs from cpu/stencil/write_image.py and convert_bin.py
+cpu/**/*.jpg
+cpu/**/*.png
